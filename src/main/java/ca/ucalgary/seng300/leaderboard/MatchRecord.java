@@ -1,4 +1,4 @@
-package ca.ucalgary.seng300.rules.leaderboard;
+package ca.ucalgary.seng300.leaderboard;
 
 import java.time.ZoneId;
 import java.time.ZonedDateTime;

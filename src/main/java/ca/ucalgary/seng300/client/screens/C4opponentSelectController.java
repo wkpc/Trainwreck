@@ -2,10 +2,9 @@ package ca.ucalgary.seng300.client.screens;
 
 import ca.ucalgary.seng300.core.identity.client.Network;
 import ca.ucalgary.seng300.core.registry.PlayerRegistry;
-import ca.ucalgary.seng300.rules.leaderboard.GameType;
-import ca.ucalgary.seng300.rules.leaderboard.LeaderBoard;
-import ca.ucalgary.seng300.rules.leaderboard.LeaderboardEntry;
-import ca.ucalgary.seng300.shared.models.Player;
+import ca.ucalgary.seng300.leaderboard.GameType;
+import ca.ucalgary.seng300.leaderboard.LeaderBoard;
+import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;

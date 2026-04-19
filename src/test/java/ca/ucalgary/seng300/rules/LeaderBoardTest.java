@@ -1,7 +1,7 @@
 package ca.ucalgary.seng300.rules;
 
 import ca.ucalgary.seng300.core.identity.client.Network;
-import ca.ucalgary.seng300.rules.leaderboard.*;
+import ca.ucalgary.seng300.leaderboard.*;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 

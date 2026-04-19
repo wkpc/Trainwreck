@@ -1,7 +1,6 @@
-package ca.ucalgary.seng300.rules.leaderboard;
+package ca.ucalgary.seng300.leaderboard;
 
 import ca.ucalgary.seng300.core.identity.client.Network;
-import javafx.css.Match;
 
 import java.util.*;
 

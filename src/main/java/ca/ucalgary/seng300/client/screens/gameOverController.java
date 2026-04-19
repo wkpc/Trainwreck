@@ -1,9 +1,8 @@
 package ca.ucalgary.seng300.client.screens;
 
-import ca.ucalgary.seng300.client.components.LeaderBoardRows;
-import ca.ucalgary.seng300.rules.leaderboard.GameType;
-import ca.ucalgary.seng300.rules.leaderboard.LeaderBoard;
-import ca.ucalgary.seng300.rules.leaderboard.LeaderboardEntry;
+import ca.ucalgary.seng300.leaderboard.GameType;
+import ca.ucalgary.seng300.leaderboard.LeaderBoard;
+import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
 import ca.ucalgary.seng300.shared.models.ActivePlayer;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;

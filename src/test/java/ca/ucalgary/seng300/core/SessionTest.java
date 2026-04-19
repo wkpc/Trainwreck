@@ -2,9 +2,8 @@ package ca.ucalgary.seng300.core;
 
 import ca.ucalgary.seng300.core.identity.client.Network;
 import ca.ucalgary.seng300.core.registry.GameRegistry;
-import ca.ucalgary.seng300.rules.leaderboard.LeaderboardEntry;
-import ca.ucalgary.seng300.rules.leaderboard.MatchRecord;
-import org.junit.jupiter.api.AfterAll;
+import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
+import ca.ucalgary.seng300.leaderboard.MatchRecord;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;

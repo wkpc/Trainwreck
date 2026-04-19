@@ -6,9 +6,9 @@ import ca.ucalgary.seng300.core.registry.PlayerRegistry;
 import ca.ucalgary.seng300.games.GameState;
 import ca.ucalgary.seng300.games.connectfour.ConnectFourGame;
 import ca.ucalgary.seng300.games.tictactoe.TicTacToeGame;
-import ca.ucalgary.seng300.rules.leaderboard.GameType;
-import ca.ucalgary.seng300.rules.leaderboard.LeaderboardEntry;
-import ca.ucalgary.seng300.rules.leaderboard.MatchRecord;
+import ca.ucalgary.seng300.leaderboard.GameType;
+import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
+import ca.ucalgary.seng300.leaderboard.MatchRecord;
 import ca.ucalgary.seng300.shared.models.*;
 
 import javax.crypto.Cipher;

@@ -1,12 +1,10 @@
 package ca.ucalgary.seng300.client.screens;
 
 import ca.ucalgary.seng300.core.identity.client.Network;
-import ca.ucalgary.seng300.core.identity.client.Session;
 import ca.ucalgary.seng300.core.registry.ChatRegistry;
 import ca.ucalgary.seng300.games.GameState;
-import ca.ucalgary.seng300.rules.leaderboard.GameType;
+import ca.ucalgary.seng300.leaderboard.GameType;
 import ca.ucalgary.seng300.shared.models.ActivePlayer;
-import ca.ucalgary.seng300.shared.models.Game;
 import ca.ucalgary.seng300.shared.models.Message;
 import javafx.animation.KeyFrame;
 import javafx.animation.Timeline;
@@ -24,7 +22,6 @@ import javafx.scene.text.Text;
 import javafx.stage.Stage;
 import ca.ucalgary.seng300.games.tictactoe.TicTacToeGame;
 import ca.ucalgary.seng300.games.tictactoe.TicTacToeBoard;
-import ca.ucalgary.seng300.games.GameState;
 import javafx.util.Duration;
 
 import java.io.IOException;

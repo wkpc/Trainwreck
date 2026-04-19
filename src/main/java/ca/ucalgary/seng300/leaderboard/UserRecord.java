@@ -1,4 +1,4 @@
-package ca.ucalgary.seng300.rules.leaderboard;
+package ca.ucalgary.seng300.leaderboard;
 
 /**
  * for holding a user wins and matches data

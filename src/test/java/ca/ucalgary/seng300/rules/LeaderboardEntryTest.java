@@ -1,6 +1,6 @@
 package ca.ucalgary.seng300.rules;
 
-import ca.ucalgary.seng300.rules.leaderboard.LeaderboardEntry;
+import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

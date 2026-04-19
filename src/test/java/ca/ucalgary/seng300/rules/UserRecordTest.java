@@ -1,7 +1,6 @@
 package ca.ucalgary.seng300.rules;
 
-import ca.ucalgary.seng300.rules.leaderboard.UserRecord;
-import org.junit.jupiter.api.BeforeAll;
+import ca.ucalgary.seng300.leaderboard.UserRecord;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

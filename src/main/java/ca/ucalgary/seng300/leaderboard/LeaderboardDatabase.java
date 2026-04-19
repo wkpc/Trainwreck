@@ -1,8 +1,5 @@
-package ca.ucalgary.seng300.rules.leaderboard;
+package ca.ucalgary.seng300.leaderboard;
 
-import ca.ucalgary.seng300.shared.models.Game;
-
-import java.lang.reflect.Array;
 import java.util.ArrayList;
 
 public class LeaderboardDatabase {

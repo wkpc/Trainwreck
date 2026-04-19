@@ -1,10 +1,8 @@
 package ca.ucalgary.seng300.rules;
 
-import ca.ucalgary.seng300.rules.leaderboard.GameType;
-import ca.ucalgary.seng300.rules.leaderboard.MatchRecord;
+import ca.ucalgary.seng300.leaderboard.GameType;
+import ca.ucalgary.seng300.leaderboard.MatchRecord;
 import org.junit.jupiter.api.Test;
-
-import java.time.ZonedDateTime;
 
 import static org.junit.jupiter.api.Assertions.*;
 

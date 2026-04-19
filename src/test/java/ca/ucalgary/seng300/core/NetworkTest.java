@@ -2,9 +2,9 @@ package ca.ucalgary.seng300.core;
 
 import ca.ucalgary.seng300.core.identity.client.Network;
 import ca.ucalgary.seng300.core.registry.GameRegistry;
-import ca.ucalgary.seng300.rules.leaderboard.GameType;
-import ca.ucalgary.seng300.rules.leaderboard.LeaderboardEntry;
-import ca.ucalgary.seng300.rules.leaderboard.MatchRecord;
+import ca.ucalgary.seng300.leaderboard.GameType;
+import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
+import ca.ucalgary.seng300.leaderboard.MatchRecord;
 import ca.ucalgary.seng300.shared.models.Game;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeAll;
@@ -12,7 +12,6 @@ import org.junit.jupiter.api.Test;
 
 import java.nio.ByteBuffer;
 import java.nio.charset.StandardCharsets;
-import java.util.ArrayList;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;

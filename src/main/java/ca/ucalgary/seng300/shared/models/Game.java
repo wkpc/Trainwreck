@@ -1,7 +1,5 @@
 package ca.ucalgary.seng300.shared.models;
 
-import ca.ucalgary.seng300.rules.leaderboard.LeaderBoard;
-
 import java.util.ArrayList;
 import java.util.List;
 
