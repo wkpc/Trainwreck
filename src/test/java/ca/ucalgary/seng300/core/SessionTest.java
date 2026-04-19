@@ -1,7 +1,7 @@
 package ca.ucalgary.seng300.core;
 
-import ca.ucalgary.seng300.core.identity.client.Network;
-import ca.ucalgary.seng300.core.registry.GameRegistry;
+import ca.ucalgary.seng300.connection.Network;
+import ca.ucalgary.seng300.registry.GameRegistry;
 import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
 import ca.ucalgary.seng300.leaderboard.MatchRecord;
 import org.junit.jupiter.api.Assertions;

@@ -1,6 +1,6 @@
 package ca.ucalgary.seng300.games.connectfour;
 
-import ca.ucalgary.seng300.core.identity.client.Network;
+import ca.ucalgary.seng300.connection.Network;
 import ca.ucalgary.seng300.games.GameState;
 
 /**

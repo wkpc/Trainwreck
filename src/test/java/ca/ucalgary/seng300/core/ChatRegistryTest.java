@@ -1,7 +1,7 @@
 package ca.ucalgary.seng300.core;
 
-import ca.ucalgary.seng300.core.registry.ChatRegistry;
-import ca.ucalgary.seng300.shared.models.Message;
+import ca.ucalgary.seng300.registry.ChatRegistry;
+import ca.ucalgary.seng300.models.Message;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

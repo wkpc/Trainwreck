@@ -6,7 +6,7 @@ package ca.ucalgary.seng300.games.tictactoe;
 //
 //
 //import the enums file
-import ca.ucalgary.seng300.core.identity.client.Network;
+import ca.ucalgary.seng300.connection.Network;
 import ca.ucalgary.seng300.games.GameState;
 
 //this is for game/move logic for tic tac toe

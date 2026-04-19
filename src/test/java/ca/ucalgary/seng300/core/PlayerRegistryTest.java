@@ -1,7 +1,7 @@
 package ca.ucalgary.seng300.core;
 
-import ca.ucalgary.seng300.core.registry.PlayerRegistry;
-import ca.ucalgary.seng300.shared.models.Player;
+import ca.ucalgary.seng300.registry.PlayerRegistry;
+import ca.ucalgary.seng300.models.Player;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

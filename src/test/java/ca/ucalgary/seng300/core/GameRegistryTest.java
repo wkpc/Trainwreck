@@ -1,9 +1,9 @@
 package ca.ucalgary.seng300.core;
 
-import ca.ucalgary.seng300.core.registry.GameRegistry;
-import ca.ucalgary.seng300.shared.models.Game;
+import ca.ucalgary.seng300.registry.GameRegistry;
+import ca.ucalgary.seng300.models.Game;
 
-import ca.ucalgary.seng300.shared.models.Tag;
+import ca.ucalgary.seng300.models.Tag;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

@@ -9,7 +9,6 @@ package ca.ucalgary.seng300.games.tictactoe;
 
 
 
-import ca.ucalgary.seng300.core.identity.client.Session;
 import ca.ucalgary.seng300.games.GameState;
 
 //this class represents the server-side tic tac toe game session (extending thread)

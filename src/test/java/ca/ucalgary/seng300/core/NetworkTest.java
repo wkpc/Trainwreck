@@ -1,11 +1,11 @@
 package ca.ucalgary.seng300.core;
 
-import ca.ucalgary.seng300.core.identity.client.Network;
-import ca.ucalgary.seng300.core.registry.GameRegistry;
+import ca.ucalgary.seng300.connection.Network;
+import ca.ucalgary.seng300.registry.GameRegistry;
 import ca.ucalgary.seng300.leaderboard.GameType;
 import ca.ucalgary.seng300.leaderboard.LeaderboardEntry;
 import ca.ucalgary.seng300.leaderboard.MatchRecord;
-import ca.ucalgary.seng300.shared.models.Game;
+import ca.ucalgary.seng300.models.Game;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
